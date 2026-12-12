@@ -18,8 +18,8 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kauanbrpe)
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?style=flat-square&logo=Instagram&logoColor=white)](https://instagram.com/kauanbrpe.dev)
-[![Lattes](https://img.shields.io/badge/Lattes-CNPq-blue?style=flat-square&logo=academia&logoColor=white)](https://lattes.cnpq.br/6860961717611650)
-[![Portfolio](https://img.shields.io/badge/Portfólio-%230077B5?style=flat-square&logo=&logoColor=white)](https://dev.kauanbrpe.com.br)
+[![Lattes](https://img.shields.io/badge/Lattes-CNPq-blue?style=flat-square&logo=academia&logoColor=white)](https://busca-cv-lattes.cnpq.br/curriculo/6860961717611650)
+[![Portfolio](https://img.shields.io/badge/Portfólio-Em%20atualização-9D4EDD?style=flat-square)](https://dev.kauanbrpe.com.br)
 [![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:kauanbrpe.dev@hotmail.com)
 
 </div>
@@ -71,6 +71,7 @@
 ![JavaScript](https://img.shields.io/badge/JavaScript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
 ![TypeScript](https://img.shields.io/badge/TypeScript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
 ![React.js](https://img.shields.io/badge/React.js-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
 ![AngularJS](https://img.shields.io/badge/AngularJS-CC2927.svg?style=for-the-badge&logo=angular&logoColor=white)
 
 ---
@@ -97,8 +98,8 @@
 ### 🎨 Design e SO
 
 ![Figma](https://img.shields.io/badge/Figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white)
-![Linux Mint](https://img.shields.io/badge/Linux%20Mint-%2387CF3E.svg?style=for-the-badge&logo=linuxmint&logoColor=white)
-![Ubuntu](https://img.shields.io/badge/Ubuntu-%23E95420.svg?style=for-the-badge&logo=ubuntu&logoColor=white)
+![Fedora](https://img.shields.io/badge/Fedora-294172?style=for-the-badge&logo=fedora&logoColor=white)
+![Windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white)
 
 ---
 
