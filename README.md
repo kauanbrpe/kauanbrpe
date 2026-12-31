@@ -17,10 +17,10 @@
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=3000&pause=800&color=9D4EDD&center=true&vCenter=true&multiline=true&width=500&height=60&lines=Estudante+de+ADS+%7C+4%C2%BA+Per%C3%ADodo+%40+UNIT;Desenvolvedor+ServiceNow+%40+EDX)](https://github.com/kauanbrpe)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kauanbrpe)
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?style=flat-square&logo=Instagram&logoColor=white)](https://instagram.com/kauanbrpe.dev)
+[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?style=flat-square&logo=Instagram&logoColor=white)](https://www.instagram.com/dev.kauanbrpe/)
 [![Lattes](https://img.shields.io/badge/Lattes-CNPq-blue?style=flat-square&logo=academia&logoColor=white)](https://busca-cv-lattes.cnpq.br/curriculo/6860961717611650)
 [![Portfolio](https://img.shields.io/badge/Portfólio-Em%20atualização-9D4EDD?style=flat-square)](https://dev.kauanbrpe.com.br)
-[![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:kauanbrpe.dev@hotmail.com)
+[![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:dev@kauanbrpe.com.br)
 
 </div>
 
